@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T07:14:27.829Z",
+ "generatedAt": "2026-11-28T20:00:21.138Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -29,7 +29,7 @@
  "totals": {
   "revenue": 0.3,
   "calls": 15,
-  "calls7d": 2,
+  "calls7d": 1,
   "payers": 5,
   "repeatPayers": 3,
   "lastPayment": {
@@ -37,8 +37,8 @@
    "chain": "base",
    "service": "mica-checker"
   },
-  "testCalls": 2,
-  "testRevenue": 0.07,
+  "testCalls": 21,
+  "testRevenue": 0.45,
   "servicesLive": 1,
   "routes": 3,
   "crossServicePayers": 0
@@ -198,12 +198,12 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-11-27",
-    "checkedAt": "2026-11-28T07:14:27.383Z"
+    "checkedAt": "2026-11-28T20:00:20.683Z"
    },
    "totals": {
     "revenue": 0.3,
     "calls": 15,
-    "calls7d": 2,
+    "calls7d": 1,
     "payers": 5,
     "repeatPayers": 3,
     "lastPayment": {
@@ -211,8 +211,8 @@
      "chain": "base",
      "service": "mica-checker"
     },
-    "testCalls": 2,
-    "testRevenue": 0.07
+    "testCalls": 21,
+    "testRevenue": 0.45
    },
    "byChain": {
     "base": {
@@ -383,9 +383,9 @@
      "test": true,
      "pattern": "Operator test (not counted)",
      "first": "2026-11-20T14:27:20.000Z",
-     "last": "2026-11-28T06:12:48.000Z",
-     "calls": 2,
-     "paid": 0.07
+     "last": "2026-11-28T08:13:25.000Z",
+     "calls": 21,
+     "paid": 0.45
     }
    ]
   }
