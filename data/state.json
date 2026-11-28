@@ -1,0 +1,16 @@
+{
+  "mica-checker": {
+    "base": {
+      "lastBlock": 63298441,
+      "dataFrom": "2026-09-07"
+    },
+    "tempo": {
+      "lastBlock": 51196101,
+      "dataFrom": "2026-11-28"
+    },
+    "solana": {
+      "lastSignature": "j7TYNifr9XSTxkNJeZZZvD1MJWtDPq2qm18Eckj7RuBBeHzmwmz8m13xLva9kjwgqLadEdHQWUo6Lrqvxsg12gW",
+      "dataFrom": "2026-11-20"
+    }
+  }
+}

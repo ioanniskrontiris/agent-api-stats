@@ -1,0 +1,42 @@
+{
+  "portfolio": {
+    "name": "Agent APIs",
+    "eyebrow": "Pay-per-call APIs for AI agents",
+    "tagline": "Every service, paid per call in USDC over x402 or MPP. No accounts, no API keys."
+  },
+  "services": [
+    {
+      "id": "mica-checker",
+      "name": "MiCA Checker",
+      "tagline": "EU crypto-licence checks from the ESMA register",
+      "description": "Is this crypto entity MiCA-authorised? Official ESMA data, paid per call by agents in USDC.",
+      "status": "live",
+      "since": "2026-08-08",
+      "color": "#2F5BD3",
+      "payTo": {
+        "base": "0x5a742afe0d29cc38b905d35773a7d11db0b8a2b2",
+        "tempo": "0x5a742afe0d29cc38b905d35773a7d11db0b8a2b2",
+        "solana": "6Ro28XJ8qY1vJHmrUEqdMc5CJBdXjhoSGU7xx3mtFhWb",
+        "solanaTokenAccount": "HmWm2gexrSS3Un7edRYjvst527KoNB4jUCnv19t4TQDR"
+      },
+      "chainsSince": { "base": "2026-08-08", "solana": "2026-11-20", "tempo": "2026-11-28" },
+      "startBlocks": { "base": 55800000, "tempo": 51140000 },
+      "routes": [
+        { "method": "GET", "path": "/check", "price": "0.02" },
+        { "method": "GET", "path": "/entity/{lei}", "price": "0.05" },
+        { "method": "GET", "path": "/noncompliant", "price": "0.02" }
+      ],
+      "howToPay": "One HTTP 402 offers both protocols. x402 accepts USDC on Base or Solana. MPP accepts USDC.e or OpenUSD on Tempo, or USDC on Base. No account, no API key.",
+      "links": {
+        "docs": "https://api.micacheck.workers.dev/docs",
+        "openapi": "https://api.micacheck.workers.dev/openapi.json",
+        "mppscan": "https://mppscan.com",
+        "health": "https://api.micacheck.workers.dev/health"
+      },
+      "testPayers": ["0x164b1b73b0c6b12a61825e392875c56ea7f93ed9"],
+      "ignoreTxs": {
+        "j7TYNifr9XSTxkNJeZZZvD1MJWtDPq2qm18Eckj7RuBBeHzmwmz8m13xLva9kjwgqLadEdHQWUo6Lrqvxsg12gW": "Solana token account setup (20 Nov 2026), not a sale"
+      }
+    }
+  ]
+}

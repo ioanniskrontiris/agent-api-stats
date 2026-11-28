@@ -1,0 +1,179 @@
+[
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-09-29T00:01:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xc9c7b38c0942914fc8ea12063bc92dcd3b581670",
+  "tx": "0xbbc423bdda17fd96858078988ff57318f61679ddb557483a51a3360e2310979a",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-07T03:39:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x055a71a5f6c64c6c75d876a132342f2669dc5bdc861dd030b22411e3b20fc5c0",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-07T15:31:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xc9c7b38c0942914fc8ea12063bc92dcd3b581670",
+  "tx": "0xbea3c6aa0b134f8811c52319edbd16166aa6e21647ecc52b87f05286c14e167b",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-14T03:42:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x0ee9b8a300f5aa7457efc9e1fe97bfac2cb9fb47fd55534e10401aa7b5f56062",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-17T05:19:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+  "tx": "0xb564be45e098598fb17eed4d14fc91bf36369d64da7443062b8a542f3465323e",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-21T03:45:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x2d900047cafc6774cdbb95a30d63f0d1e8f284208670c1af1b4ea8f226b98d54",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-24T02:00:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0x7722dfae6bbed2fd02dc07455c2f5bf14be25e4a",
+  "tx": "0x4953d2201782971fac449b02610c6c4f2edab8e2c9c32cfd068a62c3cba7723b",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-10-28T03:45:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x199d916122f39d084fd4072d0acc6964f406e89f4b3c8ee8cedd915cc2c2803c",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-01T20:18:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+  "tx": "0xdf7d37d431d2cb2b007570255e4706db8e8d81006dc1a4e8cf88e9aa96c02c72",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-04T03:47:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x032fe4ebcb518759ac285b1e16b487460d7a6e74a9844f0bdea1260e34e18a57",
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-11T03:46:33Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x6d8a4019ecc90b9b795e4e06304c0568518c63190e92635d566c51153ce21831",
+  "test": false,
+  "block": 55892089
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-18T03:48:06Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0x1767f7ece3f6c920ceffa398cb5a1e9752b7fcb873366cdf604a55e026070b37",
+  "test": false,
+  "block": 58916552
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-19T12:18:25Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+  "tx": "0x7a232311fad4bdecec154cdf0ceb628bc4e7cc7a1ceb0dacd3f84ba929bb7bf5",
+  "test": false,
+  "block": 59501651
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-20T14:27:20Z",
+  "amount": 0.05,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0x75bb2e5c2f03ef4cac6cea12cafd9f0b5551ea078961d7a408502f8221f8a375",
+  "test": true,
+  "block": 59972322
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-21T12:42:35Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0x25b832be84d7923fba1fab0393eccec1590c8114",
+  "tx": "0xdd8dcde376ae705cddac0020822f8aeef0079424119e744e1d0f541ba5e23f04",
+  "test": false,
+  "block": 60372901
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-26T08:25:00Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xa19f621581dbc851a21d6179868111709a52accc",
+  "tx": "0xcb997a219789b217fb942827b72743cfd64b5281b784b2e61100eedfd47c2c29",
+  "test": false,
+  "block": 62455626
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-11-28T06:12:48Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0xb895d03c2eeb68ef8c3b4b5407642c63cafeeb3234dad3178daafeb0254fecd3",
+  "test": true,
+  "block": 63279965
+ }
+]

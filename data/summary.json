@@ -1,0 +1,396 @@
+{
+ "generatedAt": "2026-11-28T07:14:27.829Z",
+ "refreshHours": 6,
+ "portfolio": {
+  "name": "Agent APIs",
+  "eyebrow": "Pay-per-call APIs for AI agents",
+  "tagline": "Every service, paid per call in USDC over x402 or MPP. No accounts, no API keys."
+ },
+ "chains": {
+  "base": {
+   "label": "Base",
+   "protocols": "x402 or MPP",
+   "address": "https://basescan.org/address/",
+   "tx": "https://basescan.org/tx/"
+  },
+  "tempo": {
+   "label": "Tempo",
+   "protocols": "MPP",
+   "address": "https://explore.tempo.xyz/address/",
+   "tx": "https://explore.tempo.xyz/tx/"
+  },
+  "solana": {
+   "label": "Solana",
+   "protocols": "x402",
+   "address": "https://solscan.io/account/",
+   "tx": "https://solscan.io/tx/"
+  }
+ },
+ "totals": {
+  "revenue": 0.3,
+  "calls": 15,
+  "calls7d": 2,
+  "payers": 5,
+  "repeatPayers": 3,
+  "lastPayment": {
+   "time": "2026-11-26T08:25:00Z",
+   "chain": "base",
+   "service": "mica-checker"
+  },
+  "testCalls": 2,
+  "testRevenue": 0.07,
+  "servicesLive": 1,
+  "routes": 3,
+  "crossServicePayers": 0
+ },
+ "byChain": {
+  "base": {
+   "revenue": 0.3,
+   "calls": 15
+  },
+  "tempo": {
+   "revenue": 0,
+   "calls": 0
+  },
+  "solana": {
+   "revenue": 0,
+   "calls": 0
+  }
+ },
+ "weeks": [
+  {
+   "start": "2026-09-07",
+   "byService": {}
+  },
+  {
+   "start": "2026-09-14",
+   "byService": {}
+  },
+  {
+   "start": "2026-09-21",
+   "byService": {}
+  },
+  {
+   "start": "2026-09-28",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
+  },
+  {
+   "start": "2026-10-05",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.04,
+     "calls": 2
+    }
+   }
+  },
+  {
+   "start": "2026-10-12",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.04,
+     "calls": 2
+    }
+   }
+  },
+  {
+   "start": "2026-10-19",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.04,
+     "calls": 2
+    }
+   }
+  },
+  {
+   "start": "2026-10-26",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.04,
+     "calls": 2
+    }
+   }
+  },
+  {
+   "start": "2026-11-02",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
+  },
+  {
+   "start": "2026-11-09",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
+  },
+  {
+   "start": "2026-11-16",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.06,
+     "calls": 3
+    }
+   }
+  },
+  {
+   "start": "2026-11-23",
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
+  }
+ ],
+ "services": [
+  {
+   "id": "mica-checker",
+   "name": "MiCA Checker",
+   "tagline": "EU crypto-licence checks from the ESMA register",
+   "description": "Is this crypto entity MiCA-authorised? Official ESMA data, paid per call by agents in USDC.",
+   "status": "live",
+   "since": "2026-08-08",
+   "color": "#2F5BD3",
+   "chainsSince": {
+    "base": "2026-08-08",
+    "solana": "2026-11-20",
+    "tempo": "2026-11-28"
+   },
+   "coverage": {
+    "base": "2026-09-07",
+    "tempo": "2026-11-28",
+    "solana": "2026-11-20"
+   },
+   "routes": [
+    {
+     "method": "GET",
+     "path": "/check",
+     "price": "0.02"
+    },
+    {
+     "method": "GET",
+     "path": "/entity/{lei}",
+     "price": "0.05"
+    },
+    {
+     "method": "GET",
+     "path": "/noncompliant",
+     "price": "0.02"
+    }
+   ],
+   "howToPay": "One HTTP 402 offers both protocols. x402 accepts USDC on Base or Solana. MPP accepts USDC.e or OpenUSD on Tempo, or USDC on Base. No account, no API key.",
+   "links": {
+    "docs": "https://api.micacheck.workers.dev/docs",
+    "openapi": "https://api.micacheck.workers.dev/openapi.json",
+    "mppscan": "https://mppscan.com",
+    "health": "https://api.micacheck.workers.dev/health"
+   },
+   "health": {
+    "up": true,
+    "dataAsOf": "2026-11-27",
+    "checkedAt": "2026-11-28T07:14:27.383Z"
+   },
+   "totals": {
+    "revenue": 0.3,
+    "calls": 15,
+    "calls7d": 2,
+    "payers": 5,
+    "repeatPayers": 3,
+    "lastPayment": {
+     "time": "2026-11-26T08:25:00Z",
+     "chain": "base",
+     "service": "mica-checker"
+    },
+    "testCalls": 2,
+    "testRevenue": 0.07
+   },
+   "byChain": {
+    "base": {
+     "revenue": 0.3,
+     "calls": 15
+    },
+    "tempo": {
+     "revenue": 0,
+     "calls": 0
+    },
+    "solana": {
+     "revenue": 0,
+     "calls": 0
+    }
+   },
+   "weeks": [
+    {
+     "start": "2026-09-07",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-09-14",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-09-21",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-09-28",
+     "byChain": {
+      "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-05",
+     "byChain": {
+      "base": 2,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-12",
+     "byChain": {
+      "base": 2,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-19",
+     "byChain": {
+      "base": 2,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-26",
+     "byChain": {
+      "base": 2,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-02",
+     "byChain": {
+      "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-09",
+     "byChain": {
+      "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-16",
+     "byChain": {
+      "base": 3,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-23",
+     "byChain": {
+      "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    }
+   ],
+   "payers": [
+    {
+     "address": "0xa19f621581dbc851a21d6179868111709a52accc",
+     "chain": "base",
+     "test": false,
+     "pattern": "Weekly, Wed ~03:45 UTC",
+     "first": "2026-10-07T03:39:00.000Z",
+     "last": "2026-11-26T08:25:00.000Z",
+     "calls": 8,
+     "paid": 0.16
+    },
+    {
+     "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+     "chain": "base",
+     "test": false,
+     "pattern": "Every 2–3 weeks",
+     "first": "2026-10-17T05:19:00.000Z",
+     "last": "2026-11-19T12:18:25.000Z",
+     "calls": 3,
+     "paid": 0.06
+    },
+    {
+     "address": "0xc9c7b38c0942914fc8ea12063bc92dcd3b581670",
+     "chain": "base",
+     "test": false,
+     "pattern": "Twice",
+     "first": "2026-09-29T00:01:00.000Z",
+     "last": "2026-10-07T15:31:00.000Z",
+     "calls": 2,
+     "paid": 0.04
+    },
+    {
+     "address": "0x7722dfae6bbed2fd02dc07455c2f5bf14be25e4a",
+     "chain": "base",
+     "test": false,
+     "pattern": "Once",
+     "first": "2026-10-24T02:00:00.000Z",
+     "last": "2026-10-24T02:00:00.000Z",
+     "calls": 1,
+     "paid": 0.02
+    },
+    {
+     "address": "0x25b832be84d7923fba1fab0393eccec1590c8114",
+     "chain": "base",
+     "test": false,
+     "pattern": "Once",
+     "first": "2026-11-21T12:42:35.000Z",
+     "last": "2026-11-21T12:42:35.000Z",
+     "calls": 1,
+     "paid": 0.02
+    },
+    {
+     "address": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+     "chain": "base",
+     "test": true,
+     "pattern": "Operator test (not counted)",
+     "first": "2026-11-20T14:27:20.000Z",
+     "last": "2026-11-28T06:12:48.000Z",
+     "calls": 2,
+     "paid": 0.07
+    }
+   ]
+  }
+ ],
+ "collector": {
+  "errors": []
+ }
+}
