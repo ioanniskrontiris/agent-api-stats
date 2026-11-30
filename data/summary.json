@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T20:30:23.567Z",
+ "generatedAt": "2026-11-30T08:19:34.817Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -58,10 +58,6 @@
   }
  },
  "weeks": [
-  {
-   "start": "2026-09-07",
-   "byService": {}
-  },
   {
    "start": "2026-09-14",
    "byService": {}
@@ -150,6 +146,10 @@
      "calls": 1
     }
    }
+  },
+  {
+   "start": "2026-11-30",
+   "byService": {}
   }
  ],
  "services": [
@@ -198,7 +198,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-11-27",
-    "checkedAt": "2026-11-29T20:30:22.936Z"
+    "checkedAt": "2026-11-30T08:19:34.275Z"
    },
    "totals": {
     "revenue": 0.3,
@@ -229,14 +229,6 @@
     }
    },
    "weeks": [
-    {
-     "start": "2026-09-07",
-     "byChain": {
-      "base": 0,
-      "tempo": 0,
-      "solana": 0
-     }
-    },
     {
      "start": "2026-09-14",
      "byChain": {
@@ -321,6 +313,14 @@
      "start": "2026-11-23",
      "byChain": {
       "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-30",
+     "byChain": {
+      "base": 0,
       "tempo": 0,
       "solana": 0
      }
