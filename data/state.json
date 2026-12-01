@@ -1,11 +1,11 @@
 {
   "mica-checker": {
     "base": {
-      "lastBlock": 64181975,
+      "lastBlock": 64500511,
       "dataFrom": "2026-09-07"
     },
     "tempo": {
-      "lastBlock": 51525069,
+      "lastBlock": 51643653,
       "dataFrom": "2026-11-28"
     },
     "solana": {
