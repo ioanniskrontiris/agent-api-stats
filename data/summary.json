@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:26:05.727Z",
+ "generatedAt": "2026-12-03T07:17:00.148Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.3,
-  "calls": 15,
-  "calls7d": 1,
+  "revenue": 0.32,
+  "calls": 16,
+  "calls7d": 2,
   "payers": 5,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-11-26T08:25:00Z",
+   "time": "2026-12-02T03:49:28Z",
    "chain": "base",
    "service": "mica-checker"
   },
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.3,
-   "calls": 15
+   "revenue": 0.32,
+   "calls": 16
   },
   "tempo": {
    "revenue": 0,
@@ -149,7 +149,12 @@
   },
   {
    "start": "2026-11-30",
-   "byService": {}
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
   }
  ],
  "services": [
@@ -198,16 +203,16 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-11-27",
-    "checkedAt": "2026-12-02T02:26:05.272Z"
+    "checkedAt": "2026-12-03T07:16:59.695Z"
    },
    "totals": {
-    "revenue": 0.3,
-    "calls": 15,
-    "calls7d": 1,
+    "revenue": 0.32,
+    "calls": 16,
+    "calls7d": 2,
     "payers": 5,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-11-26T08:25:00Z",
+     "time": "2026-12-02T03:49:28Z",
      "chain": "base",
      "service": "mica-checker"
     },
@@ -216,8 +221,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.3,
-     "calls": 15
+     "revenue": 0.32,
+     "calls": 16
     },
     "tempo": {
      "revenue": 0,
@@ -320,7 +325,7 @@
     {
      "start": "2026-11-30",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -333,9 +338,9 @@
      "test": false,
      "pattern": "Weekly, Wed ~03:45 UTC",
      "first": "2026-10-07T03:39:00.000Z",
-     "last": "2026-11-26T08:25:00.000Z",
-     "calls": 8,
-     "paid": 0.16
+     "last": "2026-12-02T03:49:28.000Z",
+     "calls": 9,
+     "paid": 0.18
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
