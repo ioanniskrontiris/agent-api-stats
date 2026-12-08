@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T01:58:31.038Z",
+ "generatedAt": "2026-12-08T18:26:05.107Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -203,7 +203,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-03",
-    "checkedAt": "2026-12-08T01:58:30.691Z"
+    "checkedAt": "2026-12-08T18:26:04.311Z"
    },
    "totals": {
     "revenue": 0.32,
@@ -396,6 +396,8 @@
   }
  ],
  "collector": {
-  "errors": []
+  "errors": [
+   "mica-checker/solana: The operation was aborted due to timeout"
+  ]
  }
 }
