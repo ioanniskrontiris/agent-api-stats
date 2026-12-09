@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:26:05.107Z",
+ "generatedAt": "2026-12-09T11:19:16.943Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.32,
-  "calls": 16,
+  "revenue": 0.34,
+  "calls": 17,
   "calls7d": 1,
   "payers": 5,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-02T03:49:28Z",
+   "time": "2026-12-09T03:45:54Z",
    "chain": "base",
    "service": "mica-checker"
   },
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.32,
-   "calls": 16
+   "revenue": 0.34,
+   "calls": 17
   },
   "tempo": {
    "revenue": 0,
@@ -154,7 +154,12 @@
   },
   {
    "start": "2026-12-07",
-   "byService": {}
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
   }
  ],
  "services": [
@@ -203,16 +208,16 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-03",
-    "checkedAt": "2026-12-08T18:26:04.311Z"
+    "checkedAt": "2026-12-09T11:19:15.919Z"
    },
    "totals": {
-    "revenue": 0.32,
-    "calls": 16,
+    "revenue": 0.34,
+    "calls": 17,
     "calls7d": 1,
     "payers": 5,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-12-02T03:49:28Z",
+     "time": "2026-12-09T03:45:54Z",
      "chain": "base",
      "service": "mica-checker"
     },
@@ -221,8 +226,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.32,
-     "calls": 16
+     "revenue": 0.34,
+     "calls": 17
     },
     "tempo": {
      "revenue": 0,
@@ -325,7 +330,7 @@
     {
      "start": "2026-12-07",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -338,9 +343,9 @@
      "test": false,
      "pattern": "Weekly, Wed ~03:45 UTC",
      "first": "2026-10-07T03:39:00.000Z",
-     "last": "2026-12-02T03:49:28.000Z",
-     "calls": 9,
-     "paid": 0.18
+     "last": "2026-12-09T03:45:54.000Z",
+     "calls": 10,
+     "paid": 0.2
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
@@ -396,8 +401,6 @@
   }
  ],
  "collector": {
-  "errors": [
-   "mica-checker/solana: The operation was aborted due to timeout"
-  ]
+  "errors": []
  }
 }
