@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:40:47.112Z",
+ "generatedAt": "2026-12-11T15:04:26.893Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -206,9 +206,9 @@
     "health": "https://api.micacheck.workers.dev/health"
    },
    "health": {
-    "up": true,
-    "dataAsOf": "2026-12-03",
-    "checkedAt": "2026-12-10T22:40:46.308Z"
+    "up": false,
+    "dataAsOf": "2026-12-10",
+    "checkedAt": "2026-12-11T15:04:26.246Z"
    },
    "totals": {
     "revenue": 0.34,
