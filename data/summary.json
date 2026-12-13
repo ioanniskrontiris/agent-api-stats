@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:25:08.945Z",
+ "generatedAt": "2026-12-13T21:32:36.491Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -208,7 +208,7 @@
    "health": {
     "up": false,
     "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-13T04:25:08.542Z"
+    "checkedAt": "2026-12-13T21:32:35.748Z"
    },
    "totals": {
     "revenue": 0.36,
