@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:56:03.452Z",
+ "generatedAt": "2026-12-16T08:32:23.500Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.36,
-  "calls": 18,
+  "revenue": 0.38,
+  "calls": 19,
   "calls7d": 2,
   "payers": 6,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-11T17:10:08Z",
+   "time": "2026-12-16T04:35:14Z",
    "chain": "base",
    "service": "mica-checker"
   },
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.36,
-   "calls": 18
+   "revenue": 0.38,
+   "calls": 19
   },
   "tempo": {
    "revenue": 0,
@@ -159,7 +159,12 @@
   },
   {
    "start": "2026-12-14",
-   "byService": {}
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
   }
  ],
  "services": [
@@ -208,16 +213,16 @@
    "health": {
     "up": false,
     "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-15T13:56:02.858Z"
+    "checkedAt": "2026-12-16T08:32:22.968Z"
    },
    "totals": {
-    "revenue": 0.36,
-    "calls": 18,
+    "revenue": 0.38,
+    "calls": 19,
     "calls7d": 2,
     "payers": 6,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-12-11T17:10:08Z",
+     "time": "2026-12-16T04:35:14Z",
      "chain": "base",
      "service": "mica-checker"
     },
@@ -226,8 +231,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.36,
-     "calls": 18
+     "revenue": 0.38,
+     "calls": 19
     },
     "tempo": {
      "revenue": 0,
@@ -330,7 +335,7 @@
     {
      "start": "2026-12-14",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -343,9 +348,9 @@
      "test": false,
      "pattern": "Weekly, Wed ~03:45 UTC",
      "first": "2026-10-07T03:39:00.000Z",
-     "last": "2026-12-09T03:45:54.000Z",
-     "calls": 10,
-     "paid": 0.2
+     "last": "2026-12-16T04:35:14.000Z",
+     "calls": 11,
+     "paid": 0.22
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
