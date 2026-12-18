@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:43:11.275Z",
+ "generatedAt": "2026-12-18T21:58:09.402Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.38,
-  "calls": 19,
+  "revenue": 0.4,
+  "calls": 20,
   "calls7d": 2,
-  "payers": 6,
+  "payers": 7,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-16T04:35:14Z",
+   "time": "2026-12-18T19:17:31Z",
    "chain": "base",
    "service": "mica-checker"
   },
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.38,
-   "calls": 19
+   "revenue": 0.4,
+   "calls": 20
   },
   "tempo": {
    "revenue": 0,
@@ -161,8 +161,8 @@
    "start": "2026-12-14",
    "byService": {
     "mica-checker": {
-     "revenue": 0.02,
-     "calls": 1
+     "revenue": 0.04,
+     "calls": 2
     }
    }
   }
@@ -213,16 +213,16 @@
    "health": {
     "up": false,
     "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-18T12:43:10.754Z"
+    "checkedAt": "2026-12-18T21:58:08.900Z"
    },
    "totals": {
-    "revenue": 0.38,
-    "calls": 19,
+    "revenue": 0.4,
+    "calls": 20,
     "calls7d": 2,
-    "payers": 6,
+    "payers": 7,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-12-16T04:35:14Z",
+     "time": "2026-12-18T19:17:31Z",
      "chain": "base",
      "service": "mica-checker"
     },
@@ -231,8 +231,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.38,
-     "calls": 19
+     "revenue": 0.4,
+     "calls": 20
     },
     "tempo": {
      "revenue": 0,
@@ -335,7 +335,7 @@
     {
      "start": "2026-12-14",
      "byChain": {
-      "base": 1,
+      "base": 2,
       "tempo": 0,
       "solana": 0
      }
@@ -399,6 +399,16 @@
      "pattern": "Once",
      "first": "2026-12-11T17:10:08.000Z",
      "last": "2026-12-11T17:10:08.000Z",
+     "calls": 1,
+     "paid": 0.02
+    },
+    {
+     "address": "0xfd4203a38997ae8032083a1c3da383b347f1e82e",
+     "chain": "base",
+     "test": false,
+     "pattern": "Once",
+     "first": "2026-12-18T19:17:31.000Z",
+     "last": "2026-12-18T19:17:31.000Z",
      "calls": 1,
      "paid": 0.02
     },

@@ -428,5 +428,16 @@
   "tx": "0x049949037dc553effdb9bdbfe09051619f3f80487d2f3880b69e7abe9aaad1e4",
   "block": 71026692,
   "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-12-18T19:17:31Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0xfd4203a38997ae8032083a1c3da383b347f1e82e",
+  "tx": "0x8d254d389adfbcb5606adca3b613892a05078f49cd68f70265e021cfb1db4630",
+  "block": 72155380,
+  "test": false
  }
 ]
