@@ -439,5 +439,27 @@
   "tx": "0x8d254d389adfbcb5606adca3b613892a05078f49cd68f70265e021cfb1db4630",
   "block": 72155380,
   "test": false
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-20T08:23:06Z",
+  "amount": 0.002,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0xa18bc47b4809b3d7ec810742fdee195078015c99fec43ad9c7233da78414cea2",
+  "block": 72823055,
+  "test": true
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-20T08:50:41Z",
+  "amount": 0.002,
+  "token": "USDC",
+  "payer": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+  "tx": "0xecd16e6b803e02be5e5bed3fe504744e824334c9d2432e0b419b656de9cb6455",
+  "block": 72831329,
+  "test": false
  }
 ]

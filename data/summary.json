@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:58:01.314Z",
+ "generatedAt": "2026-12-20T09:45:59.001Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,26 +27,26 @@
   }
  },
  "totals": {
-  "revenue": 0.4,
-  "calls": 20,
-  "calls7d": 2,
-  "payers": 7,
+  "revenue": 0.402,
+  "calls": 21,
+  "calls7d": 3,
+  "payers": 8,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-18T19:17:31Z",
+   "time": "2026-12-20T08:50:41Z",
    "chain": "base",
-   "service": "mica-checker"
+   "service": "sanctions-check"
   },
-  "testCalls": 21,
-  "testRevenue": 0.45,
-  "servicesLive": 1,
-  "routes": 3,
+  "testCalls": 22,
+  "testRevenue": 0.452,
+  "servicesLive": 2,
+  "routes": 6,
   "crossServicePayers": 0
  },
  "byChain": {
   "base": {
-   "revenue": 0.4,
-   "calls": 20
+   "revenue": 0.402,
+   "calls": 21
   },
   "tempo": {
    "revenue": 0,
@@ -163,6 +163,10 @@
     "mica-checker": {
      "revenue": 0.04,
      "calls": 2
+    },
+    "sanctions-check": {
+     "revenue": 0.002,
+     "calls": 1
     }
    }
   }
@@ -211,9 +215,9 @@
     "health": "https://api.micacheck.workers.dev/health"
    },
    "health": {
-    "up": false,
+    "up": true,
     "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-20T04:58:00.868Z"
+    "checkedAt": "2026-12-20T09:45:57.737Z"
    },
    "totals": {
     "revenue": 0.4,
@@ -421,6 +425,199 @@
      "last": "2026-11-28T08:13:25.000Z",
      "calls": 21,
      "paid": 0.45
+    }
+   ]
+  },
+  {
+   "id": "sanctions-check",
+   "name": "Sanctions Check",
+   "tagline": "OFAC sanctions list lookups for wallets and names",
+   "description": "Is this crypto wallet or name on the OFAC sanctions lists? Official US Treasury data. Every answer names the lists searched, their dates and the lists not searched.",
+   "status": "live",
+   "since": "2026-12-20",
+   "color": "#B4532A",
+   "chainsSince": {
+    "base": "2026-12-20",
+    "tempo": "2026-12-20"
+   },
+   "coverage": {
+    "base": "2026-12-20",
+    "tempo": "2026-12-20"
+   },
+   "routes": [
+    {
+     "method": "GET",
+     "path": "/wallet/{address}",
+     "price": "0.002"
+    },
+    {
+     "method": "GET",
+     "path": "/screen",
+     "price": "0.01"
+    },
+    {
+     "method": "GET",
+     "path": "/entry/{list}/{id}",
+     "price": "0.01"
+    }
+   ],
+   "howToPay": "One HTTP 402 offers both protocols. x402 accepts USDC on Base. MPP accepts USDC.e or OpenUSD on Tempo, or USDC on Base. No account, no API key.",
+   "links": {
+    "docs": "https://sanctions.micacheck.workers.dev/docs",
+    "openapi": "https://sanctions.micacheck.workers.dev/openapi.json",
+    "health": "https://sanctions.micacheck.workers.dev/health"
+   },
+   "health": {
+    "up": true,
+    "dataAsOf": "2026-12-18",
+    "checkedAt": "2026-12-20T09:45:58.554Z"
+   },
+   "totals": {
+    "revenue": 0.002,
+    "calls": 1,
+    "calls7d": 1,
+    "payers": 1,
+    "repeatPayers": 0,
+    "lastPayment": {
+     "time": "2026-12-20T08:50:41Z",
+     "chain": "base",
+     "service": "sanctions-check"
+    },
+    "testCalls": 1,
+    "testRevenue": 0.002
+   },
+   "byChain": {
+    "base": {
+     "revenue": 0.002,
+     "calls": 1
+    },
+    "tempo": {
+     "revenue": 0,
+     "calls": 0
+    },
+    "solana": {
+     "revenue": 0,
+     "calls": 0
+    }
+   },
+   "weeks": [
+    {
+     "start": "2026-09-28",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-05",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-12",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-19",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-10-26",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-02",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-09",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-16",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-23",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-11-30",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-12-07",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-12-14",
+     "byChain": {
+      "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    }
+   ],
+   "payers": [
+    {
+     "address": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+     "chain": "base",
+     "test": false,
+     "pattern": "Once",
+     "first": "2026-12-20T08:50:41.000Z",
+     "last": "2026-12-20T08:50:41.000Z",
+     "calls": 1,
+     "paid": 0.002
+    },
+    {
+     "address": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+     "chain": "base",
+     "test": true,
+     "pattern": "Operator test (not counted)",
+     "first": "2026-12-20T08:23:06.000Z",
+     "last": "2026-12-20T08:23:06.000Z",
+     "calls": 1,
+     "paid": 0.002
     }
    ]
   }

@@ -37,6 +37,33 @@
       "ignoreTxs": {
         "j7TYNifr9XSTxkNJeZZZvD1MJWtDPq2qm18Eckj7RuBBeHzmwmz8m13xLva9kjwgqLadEdHQWUo6Lrqvxsg12gW": "Solana token account setup (20 Nov 2026), not a sale"
       }
+    },
+    {
+      "id": "sanctions-check",
+      "name": "Sanctions Check",
+      "tagline": "OFAC sanctions list lookups for wallets and names",
+      "description": "Is this crypto wallet or name on the OFAC sanctions lists? Official US Treasury data. Every answer names the lists searched, their dates and the lists not searched.",
+      "status": "live",
+      "since": "2026-12-20",
+      "color": "#B4532A",
+      "payTo": {
+        "base": "0x198b00b8ddf6e5bcbb432ad67fdc51e98e9a1a81",
+        "tempo": "0x198b00b8ddf6e5bcbb432ad67fdc51e98e9a1a81"
+      },
+      "chainsSince": { "base": "2026-12-20", "tempo": "2026-12-20" },
+      "startBlocks": { "base": 72823000, "tempo": 54744000 },
+      "routes": [
+        { "method": "GET", "path": "/wallet/{address}", "price": "0.002" },
+        { "method": "GET", "path": "/screen", "price": "0.01" },
+        { "method": "GET", "path": "/entry/{list}/{id}", "price": "0.01" }
+      ],
+      "howToPay": "One HTTP 402 offers both protocols. x402 accepts USDC on Base. MPP accepts USDC.e or OpenUSD on Tempo, or USDC on Base. No account, no API key.",
+      "links": {
+        "docs": "https://sanctions.micacheck.workers.dev/docs",
+        "openapi": "https://sanctions.micacheck.workers.dev/openapi.json",
+        "health": "https://sanctions.micacheck.workers.dev/health"
+      },
+      "testPayers": ["0x164b1b73b0c6b12a61825e392875c56ea7f93ed9"]
     }
   ]
 }
