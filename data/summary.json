@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:16:23.594Z",
+ "generatedAt": "2026-12-22T00:34:36.479Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.402,
-  "calls": 21,
-  "calls7d": 3,
+  "revenue": 0.404,
+  "calls": 22,
+  "calls7d": 4,
   "payers": 8,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-20T08:50:41Z",
+   "time": "2026-12-21T15:19:24Z",
    "chain": "base",
    "service": "sanctions-check"
   },
@@ -41,12 +41,12 @@
   "testRevenue": 0.452,
   "servicesLive": 2,
   "routes": 6,
-  "crossServicePayers": 0
+  "crossServicePayers": 1
  },
  "byChain": {
   "base": {
-   "revenue": 0.402,
-   "calls": 21
+   "revenue": 0.404,
+   "calls": 22
   },
   "tempo": {
    "revenue": 0,
@@ -163,7 +163,12 @@
   },
   {
    "start": "2026-12-21",
-   "byService": {}
+   "byService": {
+    "sanctions-check": {
+     "revenue": 0.002,
+     "calls": 1
+    }
+   }
   }
  ],
  "services": [
@@ -212,7 +217,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-21T15:16:21.811Z"
+    "checkedAt": "2026-12-22T00:34:33.579Z"
    },
    "totals": {
     "revenue": 0.4,
@@ -465,16 +470,16 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-21T15:16:23.054Z"
+    "checkedAt": "2026-12-22T00:34:35.207Z"
    },
    "totals": {
-    "revenue": 0.002,
-    "calls": 1,
-    "calls7d": 1,
-    "payers": 1,
+    "revenue": 0.004,
+    "calls": 2,
+    "calls7d": 2,
+    "payers": 2,
     "repeatPayers": 0,
     "lastPayment": {
-     "time": "2026-12-20T08:50:41Z",
+     "time": "2026-12-21T15:19:24Z",
      "chain": "base",
      "service": "sanctions-check"
     },
@@ -483,8 +488,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.002,
-     "calls": 1
+     "revenue": 0.004,
+     "calls": 2
     },
     "tempo": {
      "revenue": 0,
@@ -587,7 +592,7 @@
     {
      "start": "2026-12-21",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -601,6 +606,16 @@
      "pattern": "Once",
      "first": "2026-12-20T08:50:41.000Z",
      "last": "2026-12-20T08:50:41.000Z",
+     "calls": 1,
+     "paid": 0.002
+    },
+    {
+     "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+     "chain": "base",
+     "test": false,
+     "pattern": "Once",
+     "first": "2026-12-21T15:19:24.000Z",
+     "last": "2026-12-21T15:19:24.000Z",
      "calls": 1,
      "paid": 0.002
     },
