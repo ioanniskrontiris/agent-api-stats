@@ -472,5 +472,27 @@
   "tx": "0x03cb3f8fffce8b693cdfc04e5b1e659969a6b85d96a9a872c7ede6708dd7a6a7",
   "block": 73379942,
   "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-12-22T02:53:01Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0x1b31e2470a7c8506a404fe351a4248b9f50dd0eb",
+  "tx": "0xb12987f96f3cc6bf6c2364335f3a4d3323302f6709c095a4d20b2c5c3b46f1f4",
+  "block": 73588028,
+  "test": false
+ },
+ {
+  "service": "mica-checker",
+  "chain": "base",
+  "time": "2026-12-22T06:02:32Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "0x7145819f05409771913718247126b6bafacea582",
+  "tx": "0x94cfa945020f099c839be3a7772b24dfdbf5a11f6dd570e1f131b5d0ac2de7b4",
+  "block": 73644883,
+  "test": false
  }
 ]
