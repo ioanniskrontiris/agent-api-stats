@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:05:07.114Z",
+ "generatedAt": "2026-12-23T05:59:05.988Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,13 +27,13 @@
   }
  },
  "totals": {
-  "revenue": 0.444,
-  "calls": 24,
+  "revenue": 0.464,
+  "calls": 25,
   "calls7d": 6,
   "payers": 10,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-22T06:02:32Z",
+   "time": "2026-12-23T04:31:33Z",
    "chain": "base",
    "service": "mica-checker"
   },
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.444,
-   "calls": 24
+   "revenue": 0.464,
+   "calls": 25
   },
   "tempo": {
    "revenue": 0,
@@ -169,8 +169,8 @@
      "calls": 1
     },
     "mica-checker": {
-     "revenue": 0.04,
-     "calls": 2
+     "revenue": 0.06,
+     "calls": 3
     }
    }
   }
@@ -220,17 +220,17 @@
    },
    "health": {
     "up": true,
-    "dataAsOf": "2026-12-10",
-    "checkedAt": "2026-12-22T23:05:04.333Z"
+    "dataAsOf": "2026-12-22",
+    "checkedAt": "2026-12-23T05:59:04.025Z"
    },
    "totals": {
-    "revenue": 0.44,
-    "calls": 22,
+    "revenue": 0.46,
+    "calls": 23,
     "calls7d": 4,
     "payers": 9,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-12-22T06:02:32Z",
+     "time": "2026-12-23T04:31:33Z",
      "chain": "base",
      "service": "mica-checker"
     },
@@ -239,8 +239,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.44,
-     "calls": 22
+     "revenue": 0.46,
+     "calls": 23
     },
     "tempo": {
      "revenue": 0,
@@ -343,7 +343,7 @@
     {
      "start": "2026-12-21",
      "byChain": {
-      "base": 2,
+      "base": 3,
       "tempo": 0,
       "solana": 0
      }
@@ -356,9 +356,9 @@
      "test": false,
      "pattern": "Weekly, Wed ~03:45 UTC",
      "first": "2026-10-07T03:39:00.000Z",
-     "last": "2026-12-16T04:35:14.000Z",
-     "calls": 11,
-     "paid": 0.22
+     "last": "2026-12-23T04:31:33.000Z",
+     "calls": 12,
+     "paid": 0.24
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
@@ -494,7 +494,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-22T23:05:06.105Z"
+    "checkedAt": "2026-12-23T05:59:04.839Z"
    },
    "totals": {
     "revenue": 0.004,
