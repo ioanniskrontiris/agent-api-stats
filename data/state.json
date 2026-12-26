@@ -1,26 +1,26 @@
 {
   "mica-checker": {
     "base": {
-      "lastBlock": 75498066,
+      "lastBlock": 75656744,
       "dataFrom": "2026-09-07"
     },
     "tempo": {
-      "lastBlock": 55742665,
+      "lastBlock": 55801920,
       "dataFrom": "2026-11-28"
     },
     "solana": {
-      "lastSignature": "j7TYNifr9XSTxkNJeZZZvD1MJWtDPq2qm18Eckj7RuBBeHzmwmz8m13xLva9kjwgqLadEdHQWUo6Lrqvxsg12gW",
+      "lastSignature": "3ZRPeNGs4UbdTAqt4GBvZ1fY6VzQcHeEKof6cZ6aLCvvPvtP7uyUTsavxdYETovGXaw3DYS5DRVAv33DMDhU76pC",
       "dataFrom": "2026-11-20"
     }
   },
   "sanctions-check": {
     "base": {
       "dataFrom": "2026-12-20",
-      "lastBlock": 75498101
+      "lastBlock": 75656778
     },
     "tempo": {
       "dataFrom": "2026-12-20",
-      "lastBlock": 55742678
+      "lastBlock": 55801932
     }
   }
 }

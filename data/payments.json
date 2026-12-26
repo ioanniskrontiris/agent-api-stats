@@ -505,5 +505,16 @@
   "tx": "0xb228d0709948ee4782703d9a6958d37dd9ad7fbd18f0474e28070f8b4ee1f67e",
   "block": 74049588,
   "test": false
+ },
+ {
+  "time": "2026-12-26T16:22:48Z",
+  "amount": 0.02,
+  "token": "USDC",
+  "payer": "u1RpUkFkJocnw8U9tvD2ivygnSPfUXJHJK1i1wFSnsL",
+  "block": 486262158,
+  "service": "mica-checker",
+  "chain": "solana",
+  "tx": "3ZRPeNGs4UbdTAqt4GBvZ1fY6VzQcHeEKof6cZ6aLCvvPvtP7uyUTsavxdYETovGXaw3DYS5DRVAv33DMDhU76pC",
+  "test": false
  }
 ]
