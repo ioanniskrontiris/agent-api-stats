@@ -1,11 +1,11 @@
 {
   "mica-checker": {
     "base": {
-      "lastBlock": 75244281,
+      "lastBlock": 75369585,
       "dataFrom": "2026-09-07"
     },
     "tempo": {
-      "lastBlock": 55647894,
+      "lastBlock": 55694688,
       "dataFrom": "2026-11-28"
     },
     "solana": {
@@ -16,11 +16,11 @@
   "sanctions-check": {
     "base": {
       "dataFrom": "2026-12-20",
-      "lastBlock": 75244296
+      "lastBlock": 75369794
     },
     "tempo": {
       "dataFrom": "2026-12-20",
-      "lastBlock": 55647900
+      "lastBlock": 55694765
     }
   }
 }
