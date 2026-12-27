@@ -516,5 +516,38 @@
   "chain": "solana",
   "tx": "3ZRPeNGs4UbdTAqt4GBvZ1fY6VzQcHeEKof6cZ6aLCvvPvtP7uyUTsavxdYETovGXaw3DYS5DRVAv33DMDhU76pC",
   "test": false
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-27T07:01:34Z",
+  "amount": 0.002,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0x8cd32d242b6eac7f19d17b85e55efe86c7c0686068b126f8f15d2266da477825",
+  "block": 75822595,
+  "test": true
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-27T07:01:46Z",
+  "amount": 0.01,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0x0588af1e67d618305027813ada775554d4c173f19778c27af0fefbfb7d74b873",
+  "block": 75822654,
+  "test": true
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-27T07:01:57Z",
+  "amount": 0.01,
+  "token": "USDC",
+  "payer": "0x164b1b73b0c6b12a61825e392875c56ea7f93ed9",
+  "tx": "0x04ba1f42505a456c494a99ce245bb2a1f0ac6313a35ff84c78329f84357f7d4f",
+  "block": 75822711,
+  "test": true
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:43:01.734Z",
+ "generatedAt": "2026-12-27T13:14:50.814Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -29,7 +29,7 @@
  "totals": {
   "revenue": 0.484,
   "calls": 26,
-  "calls7d": 6,
+  "calls7d": 5,
   "payers": 11,
   "repeatPayers": 3,
   "lastPayment": {
@@ -37,8 +37,8 @@
    "chain": "solana",
    "service": "mica-checker"
   },
-  "testCalls": 22,
-  "testRevenue": 0.452,
+  "testCalls": 25,
+  "testRevenue": 0.474,
   "servicesLive": 2,
   "routes": 6,
   "crossServicePayers": 1
@@ -221,7 +221,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-22",
-    "checkedAt": "2026-12-27T05:42:59.492Z"
+    "checkedAt": "2026-12-27T13:14:48.460Z"
    },
    "totals": {
     "revenue": 0.48,
@@ -504,12 +504,12 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-27T05:43:00.889Z"
+    "checkedAt": "2026-12-27T13:14:49.715Z"
    },
    "totals": {
     "revenue": 0.004,
     "calls": 2,
-    "calls7d": 2,
+    "calls7d": 1,
     "payers": 2,
     "repeatPayers": 0,
     "lastPayment": {
@@ -517,8 +517,8 @@
      "chain": "base",
      "service": "sanctions-check"
     },
-    "testCalls": 1,
-    "testRevenue": 0.002
+    "testCalls": 4,
+    "testRevenue": 0.024
    },
    "byChain": {
     "base": {
@@ -659,9 +659,9 @@
      "test": true,
      "pattern": "Operator test (not counted)",
      "first": "2026-12-20T08:23:06.000Z",
-     "last": "2026-12-20T08:23:06.000Z",
-     "calls": 1,
-     "paid": 0.002
+     "last": "2026-12-27T07:01:57.000Z",
+     "calls": 4,
+     "paid": 0.024
     }
    ]
   }
