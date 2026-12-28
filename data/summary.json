@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:28:40.233Z",
+ "generatedAt": "2026-12-28T22:27:13.439Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -29,7 +29,7 @@
  "totals": {
   "revenue": 0.484,
   "calls": 26,
-  "calls7d": 5,
+  "calls7d": 4,
   "payers": 11,
   "repeatPayers": 3,
   "lastPayment": {
@@ -216,7 +216,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-22",
-    "checkedAt": "2026-12-28T06:28:37.674Z"
+    "checkedAt": "2026-12-28T22:27:10.691Z"
    },
    "totals": {
     "revenue": 0.48,
@@ -499,12 +499,12 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-28T06:28:39.039Z"
+    "checkedAt": "2026-12-28T22:27:12.420Z"
    },
    "totals": {
     "revenue": 0.004,
     "calls": 2,
-    "calls7d": 1,
+    "calls7d": 0,
     "payers": 2,
     "repeatPayers": 0,
     "lastPayment": {
