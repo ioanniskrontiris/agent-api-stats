@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:15:24.306Z",
+ "generatedAt": "2026-12-28T06:28:40.233Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -58,15 +58,6 @@
   }
  },
  "weeks": [
-  {
-   "start": "2026-10-05",
-   "byService": {
-    "mica-checker": {
-     "revenue": 0.04,
-     "calls": 2
-    }
-   }
-  },
   {
    "start": "2026-10-12",
    "byService": {
@@ -173,6 +164,10 @@
      "calls": 4
     }
    }
+  },
+  {
+   "start": "2026-12-28",
+   "byService": {}
   }
  ],
  "services": [
@@ -221,7 +216,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-22",
-    "checkedAt": "2026-12-27T22:15:22.224Z"
+    "checkedAt": "2026-12-28T06:28:37.674Z"
    },
    "totals": {
     "revenue": 0.48,
@@ -252,14 +247,6 @@
     }
    },
    "weeks": [
-    {
-     "start": "2026-10-05",
-     "byChain": {
-      "base": 2,
-      "tempo": 0,
-      "solana": 0
-     }
-    },
     {
      "start": "2026-10-12",
      "byChain": {
@@ -346,6 +333,14 @@
       "base": 3,
       "tempo": 0,
       "solana": 1
+     }
+    },
+    {
+     "start": "2026-12-28",
+     "byChain": {
+      "base": 0,
+      "tempo": 0,
+      "solana": 0
      }
     }
    ],
@@ -504,7 +499,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-27T22:15:23.404Z"
+    "checkedAt": "2026-12-28T06:28:39.039Z"
    },
    "totals": {
     "revenue": 0.004,
@@ -535,14 +530,6 @@
     }
    },
    "weeks": [
-    {
-     "start": "2026-10-05",
-     "byChain": {
-      "base": 0,
-      "tempo": 0,
-      "solana": 0
-     }
-    },
     {
      "start": "2026-10-12",
      "byChain": {
@@ -627,6 +614,14 @@
      "start": "2026-12-21",
      "byChain": {
       "base": 1,
+      "tempo": 0,
+      "solana": 0
+     }
+    },
+    {
+     "start": "2026-12-28",
+     "byChain": {
+      "base": 0,
       "tempo": 0,
       "solana": 0
      }
