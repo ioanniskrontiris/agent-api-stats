@@ -560,5 +560,16 @@
   "tx": "0x82a38b469658f958f01bd070ca6d64bee2d3b401b49ffad6c00484de79308385",
   "block": 77073318,
   "test": false
+ },
+ {
+  "service": "sanctions-check",
+  "chain": "base",
+  "time": "2026-12-30T10:50:46Z",
+  "amount": 0.01,
+  "token": "USDC",
+  "payer": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+  "tx": "0xf457a4991bf8fb59a41f93adff74711a67357078e0ee4958bb7f5beba061550a",
+  "block": 77187356,
+  "test": false
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:23:00.374Z",
+ "generatedAt": "2026-12-30T19:30:23.064Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,15 +27,15 @@
   }
  },
  "totals": {
-  "revenue": 0.504,
-  "calls": 27,
-  "calls7d": 2,
+  "revenue": 0.514,
+  "calls": 28,
+  "calls7d": 3,
   "payers": 11,
-  "repeatPayers": 3,
+  "repeatPayers": 4,
   "lastPayment": {
-   "time": "2026-12-30T04:30:39Z",
+   "time": "2026-12-30T10:50:46Z",
    "chain": "base",
-   "service": "mica-checker"
+   "service": "sanctions-check"
   },
   "testCalls": 25,
   "testRevenue": 0.474,
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.484,
-   "calls": 26
+   "revenue": 0.494,
+   "calls": 27
   },
   "tempo": {
    "revenue": 0,
@@ -171,6 +171,10 @@
     "mica-checker": {
      "revenue": 0.02,
      "calls": 1
+    },
+    "sanctions-check": {
+     "revenue": 0.01,
+     "calls": 1
     }
    }
   }
@@ -221,7 +225,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-22",
-    "checkedAt": "2026-12-30T06:22:57.875Z"
+    "checkedAt": "2026-12-30T19:30:19.489Z"
    },
    "totals": {
     "revenue": 0.5,
@@ -504,16 +508,16 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-30T06:22:59.359Z"
+    "checkedAt": "2026-12-30T19:30:21.634Z"
    },
    "totals": {
-    "revenue": 0.004,
-    "calls": 2,
-    "calls7d": 0,
+    "revenue": 0.014,
+    "calls": 3,
+    "calls7d": 1,
     "payers": 2,
-    "repeatPayers": 0,
+    "repeatPayers": 1,
     "lastPayment": {
-     "time": "2026-12-21T15:19:24Z",
+     "time": "2026-12-30T10:50:46Z",
      "chain": "base",
      "service": "sanctions-check"
     },
@@ -522,8 +526,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.004,
-     "calls": 2
+     "revenue": 0.014,
+     "calls": 3
     },
     "tempo": {
      "revenue": 0,
@@ -626,7 +630,7 @@
     {
      "start": "2026-12-28",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -637,11 +641,11 @@
      "address": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
      "chain": "base",
      "test": false,
-     "pattern": "Once",
+     "pattern": "Twice",
      "first": "2026-12-20T08:50:41.000Z",
-     "last": "2026-12-20T08:50:41.000Z",
-     "calls": 1,
-     "paid": 0.002
+     "last": "2026-12-30T10:50:46.000Z",
+     "calls": 2,
+     "paid": 0.012
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
