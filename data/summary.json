@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:56:54.467Z",
+ "generatedAt": "2026-12-30T06:23:00.374Z",
  "refreshHours": 6,
  "portfolio": {
   "name": "Agent APIs",
@@ -27,14 +27,14 @@
   }
  },
  "totals": {
-  "revenue": 0.484,
-  "calls": 26,
+  "revenue": 0.504,
+  "calls": 27,
   "calls7d": 2,
   "payers": 11,
   "repeatPayers": 3,
   "lastPayment": {
-   "time": "2026-12-26T16:22:48Z",
-   "chain": "solana",
+   "time": "2026-12-30T04:30:39Z",
+   "chain": "base",
    "service": "mica-checker"
   },
   "testCalls": 25,
@@ -45,8 +45,8 @@
  },
  "byChain": {
   "base": {
-   "revenue": 0.464,
-   "calls": 25
+   "revenue": 0.484,
+   "calls": 26
   },
   "tempo": {
    "revenue": 0,
@@ -167,7 +167,12 @@
   },
   {
    "start": "2026-12-28",
-   "byService": {}
+   "byService": {
+    "mica-checker": {
+     "revenue": 0.02,
+     "calls": 1
+    }
+   }
   }
  ],
  "services": [
@@ -216,17 +221,17 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-22",
-    "checkedAt": "2026-12-29T19:56:50.626Z"
+    "checkedAt": "2026-12-30T06:22:57.875Z"
    },
    "totals": {
-    "revenue": 0.48,
-    "calls": 24,
+    "revenue": 0.5,
+    "calls": 25,
     "calls7d": 2,
     "payers": 10,
     "repeatPayers": 3,
     "lastPayment": {
-     "time": "2026-12-26T16:22:48Z",
-     "chain": "solana",
+     "time": "2026-12-30T04:30:39Z",
+     "chain": "base",
      "service": "mica-checker"
     },
     "testCalls": 21,
@@ -234,8 +239,8 @@
    },
    "byChain": {
     "base": {
-     "revenue": 0.46,
-     "calls": 23
+     "revenue": 0.48,
+     "calls": 24
     },
     "tempo": {
      "revenue": 0,
@@ -338,7 +343,7 @@
     {
      "start": "2026-12-28",
      "byChain": {
-      "base": 0,
+      "base": 1,
       "tempo": 0,
       "solana": 0
      }
@@ -351,9 +356,9 @@
      "test": false,
      "pattern": "Weekly, Wed ~03:45 UTC",
      "first": "2026-10-07T03:39:00.000Z",
-     "last": "2026-12-23T04:31:33.000Z",
-     "calls": 12,
-     "paid": 0.24
+     "last": "2026-12-30T04:30:39.000Z",
+     "calls": 13,
+     "paid": 0.26
     },
     {
      "address": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
@@ -499,7 +504,7 @@
    "health": {
     "up": true,
     "dataAsOf": "2026-12-18",
-    "checkedAt": "2026-12-29T19:56:53.517Z"
+    "checkedAt": "2026-12-30T06:22:59.359Z"
    },
    "totals": {
     "revenue": 0.004,
